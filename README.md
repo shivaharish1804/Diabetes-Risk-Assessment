@@ -1,7 +1,5 @@
 # 🩺 Diabetes Risk Assessment
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue) ![XGBoost](https://img.shields.io/badge/Model-XGBoost-orange) ![SHAP](https://img.shields.io/badge/Explainability-SHAP-green)
-
 Predict which individuals are at high risk of diabetes — and explain *why* — using an ensemble of machine learning models and SHAP explainability on real-world health survey data.
 
 ---

@@ -199,12 +199,3 @@ This tool is for **educational purposes only**. It is not a substitute for medic
 
 ---
 
-## Internship Details
-
-| Field | Detail |
-|---|---|
-| Intern ID | CITS6178 |
-| Organisation | Codtech IT Solutions Private Limited |
-| Domain | Artificial Intelligence & Machine Learning |
-| Project | Diabetes Risk Assessment |
-
